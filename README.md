@@ -2,6 +2,7 @@
 
 <p align="center">
   <strong>Backend Engineer</strong> · Python · Django · PostgreSQL · Docker<br>
+  <strong>LLM Evaluation</strong> · golden sets · LLM-as-judge · eval harnesses<br>
   <sub>CS undergrad at Scaler School of Technology & BITS Pilani · Bangalore, India</sub>
 </p>
 
@@ -21,9 +22,11 @@
 
 I build backend systems that actually ship. As a solo freelancer I took a **B2B e-commerce platform from zero to production in 6 weeks** — Django REST API, React frontend, PostgreSQL — now [live at pronounjeans.com](https://www.pronounjeans.com/) and serving **50+ active B2B users**. Most of my work sits at the intersection of clean API design, concurrency correctness, and containerized deployment.
 
+I also build **evaluation** for LLM systems — hand-labelled golden sets, blind LLM-as-judge scoring, and judge-vs-human agreement studies, because a system you can't measure isn't a system you can trust.
+
 **Currently:** building [CodeGraph](https://github.com/Talin12/CodeGraph) — a static-analysis engine that maps code relationships using Python's AST, with Celery + Redis handling heavy parsing off the request thread.
 
-**Open to:** backend / full-stack internships at early-stage startups where I can own features end-to-end.
+**Open to:** backend / full-stack internships at early-stage startups where I can own features end-to-end, and contract work on AI evaluation and benchmark design.
 
 <p align="left">
   <a href="https://www.pronounjeans.com/"><img src="https://img.shields.io/badge/Live_in_production-pronounjeans.com-16A34A?style=flat-square" /></a>
@@ -50,6 +53,22 @@ Designed, built, and deployed the entire platform solo, end-to-end.
 - Diagnosed and fixed a production static-file outage via Django's `collectstatic` pipeline + Whitenoise — **eliminated 100% of frontend asset errors**
 
 <sub>`Django` `Django REST Framework` `PostgreSQL` `Supabase` `React` `Whitenoise` `Render` `Vercel`</sub>
+
+---
+
+### 🧪 Delta Support Agent — *LLM evaluation harness*
+**Sept 2026**
+
+&nbsp;&nbsp;[**💻 Code**](https://github.com/Talin12/delta-support-agent)
+
+An AI support agent built on the Customer Support on Twitter dataset — and, more to the point, the evidence for whether it can be trusted.
+
+- **10-intent taxonomy derived from the data**, not assumed up front
+- **Hand-labelled golden set** with a written codebook, plus human reply scores
+- **Blind LLM-as-judge** harness, validated against human raters for agreement
+- Documented failure analysis — including that the agent fabricated employee initials in **91%** of replies — and a written account of why the headline metric misleads
+
+<sub>`Python` `LLM-as-judge` `golden sets` `inter-rater agreement` `failure analysis` `Make`</sub>
 
 ---
 
@@ -91,9 +110,11 @@ Full-stack banking application — designed and built the React frontend and Dja
 
 **Frontend** &nbsp;&nbsp;`React` `Vite`
 
+**ML & Evaluation** &nbsp;&nbsp;`pandas` `Jupyter` `DuckDB` `golden-set design` `LLM-as-judge` `inter-rater agreement`
+
 **Data & Infra** &nbsp;&nbsp;`PostgreSQL` `Redis` `Supabase` `Docker` `Docker Compose` `Linux` `Git` `Postman`
 
-**Focus areas** &nbsp;&nbsp;REST API design · async task processing · concurrency control · database schema design · containerization
+**Focus areas** &nbsp;&nbsp;REST API design · async task processing · concurrency control · database schema design · containerization · evaluation design
 
 ---
 
